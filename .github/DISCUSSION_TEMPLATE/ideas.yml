@@ -1,0 +1,39 @@
+title: "[Idea]: "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share an idea for the runner, the benchmark, or the project. If it gains support and fits the roadmap, a maintainer will turn it into an issue.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of CareerBench?
+      options:
+        - Runner (tooling, CLI, integrations)
+        - Benchmark content / methodology
+        - Docs
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Start with the problem, not the solution. Who runs into it and when?
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or workarounds you've considered
